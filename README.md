@@ -1,65 +1,20 @@
 # Hi, I'm Ferry 👋
 
-**Technical Lead & Full Stack Engineer** based in Balikpapan, East Kalimantan, Indonesia.
+Technical Lead from Balikpapan, turning field problems into production software.
 
-I build scalable, reliable end-to-end systems — with a focus on the **mining industry**,  
-where I've worked on Fleet & Hauling Management, IoT integration, and operational data platforms.
+## Core Skills
+- **System Integration**
+- **Solution Architecture**
+- **Technical Leadership**
 
-**Stack:** `JavaScript` · `TypeScript` · `Node.js` · `React` · `Next.js` · `PostgreSQL` · `Docker` · `Kubernetes` · `CI/CD`
+## Tech Stack
+TypeScript · Node.js · Express · React · Next.js · MySQL · REST · GraphQL · Docker · GitHub Actions
 
----
+## Featured Work
+- [Face Recognition Attendance](https://github.com/ferryops/facial-recognition-attendance-system): Next.js, TypeScript, face-api.js, Supabase
 
-### 🧭 What I Do
+## Writing
+I write about software engineering on [dev.to/ferryops](https://dev.to/ferryops).
 
-- 🏗️ Design resilient system architecture and REST APIs that handle thousands of daily transactions.
-- ⛏️ Build **Fleet & Hauling Management Systems** integrating real-time tracking, IoT, and telematics.
-- 🚀 Automate CI/CD pipelines and improve deployment reliability.
-- 🧑‍🏫 Mentor engineers, run code reviews, and define engineering standards.
-- 🔗 Integrate third-party and legacy systems without disrupting existing workflows.
-
----
-
-### 🛠️ Selected Projects
-
-| Project | Stack |
-|---|---|
-| **Famous** — Fleet & Hauling Management System | Express.js · React · MariaDB · IoT |
-| **MHaulProX v2** — Next-gen Hauling Platform | Express.js · React · PostgreSQL · AI/ML |
-| **Digital Platforms** for Mining Industry | Next.js · TypeScript · Payload CMS · PHP |
-
----
-
-### 📝 Latest Articles
-
-- [📦 My Redis Payload Was Too Large, So I Just Gzipped It](https://dev.to/ferryops/my-redis-payload-was-too-large-so-i-just-gzipped-it-91f) — Nov 07, 2026
-- [I Stopped Struggling with SSH — Thanks to Termius](https://dev.to/ferryops/i-stopped-struggling-with-ssh-thanks-to-termius-3m8p) — Apr 16, 2026
-- [I Stopped Using useEffect for Data Fetching in React](https://dev.to/ferryops/i-stopped-using-useeffect-for-data-fetching-in-react-3ahn) — Dec 23, 2025
-- [🚀 My Experience Switching from VS Code to Zed](https://dev.to/ferryops/my-experience-switching-from-vs-code-to-zed-183d) — Oct 19, 2025
-- [📷Building a Face Recognition Attendance System with Next.js, TypeScript, face-api.js, and Supabase](https://dev.to/ferryops/building-a-face-recognition-attendance-system-with-nextjs-typescript-face-apijs-and-supabase-41jp) — Oct 15, 2025
-- [🚀 From 2–5 Minutes to < 1 Second: How a Small Nginx Config Change Boosted My Website](https://dev.to/ferryops/from-2-5-minutes-to-1-second-how-a-small-nginx-config-change-boosted-my-website-4h8j) — Sep 08, 2025
-
----
-
-### 🔭 Recent Repositories
-
-| Repository | Description |
-|---|---|
-| — | — |
-
----
-
-### 📊 Stats
-
-![GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?bg_color=0000&title_color=4C71F1&text_color=8A919F&line_height=24&border_color=8884&username=ferryops&hide=contribs&show_icons=true&count_private=true&theme=vue)
-![Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?bg_color=0000&title_color=4C71F1&text_color=8A919F&card_width=240&border_color=8884&username=ferryops&layout=compact&theme=vue)
-
----
-
-### 📬 Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ferry%20Ananda%20Febian-0A66C2?logo=linkedin)](https://www.linkedin.com/in/ferry-ananda-febian)
-[![Portfolio](https://img.shields.io/badge/Portfolio-ferryops.vercel.app-4C71F1)](https://ferryops.vercel.app)
-[![Dev.to](https://img.shields.io/badge/Blog-dev.to%2Fferryops-0A0A0A?logo=devdotto)](https://dev.to/ferryops)
-[![Email](https://img.shields.io/badge/Email-ferry.a.febian%40gmail.com-EA4335?logo=gmail)](mailto:ferry.a.febian@gmail.com)
-
-> Last updated: **December 29, 2026** (Asia/Makassar)
+## Connect
+[Portfolio](https://ferryops.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ferry-anandafebian)
